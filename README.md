@@ -16,22 +16,25 @@ My defaults: question the obvious, connect the dots, solve the root problem. I s
 ## 🚀 What I'm building
  
 thynk studio is my experimental home (for now) where my own digital products get designed, built and shipped end to end.
+
+Along the way, I'm sharing the skills I use in my own work: an open library for product designers who design and build with AI. Take them, adapt them and make them yours.
+
+[Product Design Skills Library](https://github.com/thynk-studio/product-design-skills)
  
-[Product Design Skills Library](https://github.com/YOUR-USERNAME/YOUR-SKILLS-REPO)
- 
-* 🧩 Portable Skills for Claude Code & Codex for all things product
-* 🤖 AI Agent & Agentic Workflows from Research to Code
+* 👾 Portable Skills for Claude Code & Codex for all things product
+* ⛓️ AI Agent & Agentic Workflows from Research to Code
 * 💻 Practical  Resources
+* 🪄...more to come 
 
 **Currently working on:**
  
-* 🤝 **ConnAct:** an event app that shows who in the room is relevant and open to a conversation
-* 🍳 **Kala:** a recipe collector app that brings your saved recipes into one place and helps you actually cook them
-* 🧭 **Build Better:** a guided SaaS platform that takes vibe coders from idea to tested concept before they start coding.
+* 🧑‍🧒‍🧒 **ConnAct:** an event app that shows who in the room is relevant and open to a conversation
+* 🌶️ **Kala:** a recipe collector app that brings your saved recipes into one place and helps you actually cook them
+* 🤖 **Build Better:** a guided SaaS platform that takes vibe coders from idea to tested concept before they start coding.
 
 The library as well my portfolio is growing step by step. Star the repository to follow its progress.
  
-## 🧠 What I care about
+## 🤯 What I care about
  
 * Understanding the why before making design decisions.
 * Letting evidence overrule assumptions, including my own.
@@ -39,10 +42,10 @@ The library as well my portfolio is growing step by step. Star the repository to
 * Knowing where AI helps, where it misleads and where a human has to decide.
 * Connecting user needs, design and business.
  
-## 🌎 Find me elsewhere
+## 🤙 Find me elsewhere
  
 * [thynk studio](https://thynk-studio.com)
 * [LinkedIn](https://www.linkedin.com/in/danielakun/)
- 
-Fueled by curiosity, driven by ideas, coffee optional. Ideas, feedback or a role in mind? Say hello.
- 
+Not there? Then I'm probably surfing or walking my dog Fluffy 😉
+
+Fueled by curiosity, driven by good problems, coffee optional. A project, feedback or a role in mind? Say hello.
