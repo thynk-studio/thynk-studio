@@ -10,8 +10,6 @@ I take a strict strategy-first approach to complex problems. Backed by a diverse
 My route has taken me across industries, countries and roles. Not a straight line, and rarely by accident. Each move added a perspective I use in product work today.
 
 I completed the Product Design (UX/UI) Certificate at Digitale Leute School: 848 units, hands-on projects and insights from leading practitioners at Airbnb, Miro and Zalando. Currently adding Vibe Coding / AI Design Engineering there to go deeper into prompt engineering, agentic AI, workflow automation and AI product architecture.
-
-My defaults: question the obvious, connect the dots, solve the root problem. I stay hands-on throughout: guiding decisions, challenging outputs, keeping the focus on the right problem.
   
 ## 🚀 What I'm building
  
@@ -24,7 +22,7 @@ Along the way, I'm sharing the skills I use in my own work: an open library for 
 * 👾 Portable Skills for Claude Code & Codex for all things product
 * ⛓️ AI Agents & Agentic Workflows from Research to Code
 * 🔍 Product strategy and UX research
-* 📝 Case study and CV support
+* 📝 Case study and CV support for product designers
 * 💻 Practical  Resources
 * 🪄 more to come... 
 
@@ -34,7 +32,13 @@ Along the way, I'm sharing the skills I use in my own work: an open library for 
 * 🌶️ **Kala:** a recipe collector app that brings your saved recipes into one place and helps you actually cook them
 * 🤖 **Build Better:** a guided SaaS platform that takes vibe coders from idea to tested concept before they start coding.
 
-The library as well my portfolio is growing step by step. Star the repository to follow its progress.
+The library as well my portfolio is growing step by step. New resources are added regularly. Star the repository to follow its progress.
+
+## My Stack
+
+`Figma` · `Miro` · `Claude Code` · `Codex` · `Cursor` · `Lovable` · `Replit` · `Git` · `GitHub` · `Vercel` · `Notion`
+
+**Currently exploring:** `Netlify` · `n8n` · `Zapier` · `Make` · `Airtable` · `Retool` · `LangChain` · `CrewAI`
  
 ## 🤯 What I care about
  
