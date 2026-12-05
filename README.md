@@ -15,7 +15,7 @@ My defaults: question the obvious, connect the dots, solve the root problem. I s
   
 ## 🚀 What I'm building
  
-THYNK Studio is my experimental home (for now) where my own digital products get designed, built and shipped end to end.
+thynk studio is my experimental home (for now) where my own digital products get designed, built and shipped end to end.
  
 [Product Design Skills Library](https://github.com/YOUR-USERNAME/YOUR-SKILLS-REPO)
  
@@ -41,7 +41,7 @@ The library as well my portfolio is growing step by step. Star the repository to
  
 ## 🌎 Find me elsewhere
  
-* [THYNK Studio](https://thynk-studio.com)
+* [thynk studio](https://thynk-studio.com)
 * [LinkedIn](https://www.linkedin.com/in/danielakun/)
  
 Fueled by curiosity, driven by ideas, coffee optional. Ideas, feedback or a role in mind? Say hello.
