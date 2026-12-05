@@ -46,6 +46,7 @@ The library as well my portfolio is growing step by step. Star the repository to
  
 * [thynk studio](https://thynk-studio.com)
 * [LinkedIn](https://www.linkedin.com/in/danielakun/)
+
 Not there? Then I'm probably surfing or walking my dog Fluffy 😉
 
 Fueled by curiosity, driven by good problems, coffee optional. A project, feedback or a role in mind? Say hello.
