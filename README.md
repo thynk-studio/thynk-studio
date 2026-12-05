@@ -5,7 +5,7 @@ UX • Product Strategy • AI Architecture • Agentic AI & Automation | Ex-Fou
  
 I design products, build them with AI, and share the skills I use along the way while learning every day myself.
 
-As a Product Design Engineer, I take a strict strategy-first approach to complex problems. Backed by a diverse background in business, marketing, and strategy, I define what to build and architect how it runs. My work blends UX with AI product architecture, Agentic AI, and automation to rapidly prototype, test, and ship functional digital products.
+I take a strict strategy-first approach to complex problems. Backed by a diverse background in business, marketing, and strategy, I define what to build and architect how it runs. My work blends UX with AI product architecture, Agentic AI, and automation to rapidly prototype, test, and ship functional digital products.
 
 My route has taken me across industries, countries and roles. Not a straight line, and rarely by accident. Each move added a perspective I use in product work today.
 
