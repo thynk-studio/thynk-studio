@@ -1,7 +1,7 @@
 # Hi, I'm Daniela Kunkel 👋
  
 **AI-native Product Designer, becoming a Product Design Engineer
-UX • Product Strategy • AI Architecture • Agentic AI & Automation | Founder | Mentor**
+UX • Product Strategy • AI Architecture • Agentic AI & Automation | Ex-Founder | Mentor**
  
 I design products, build them with AI, and share the skills I use along the way while learning every day myself.
 
