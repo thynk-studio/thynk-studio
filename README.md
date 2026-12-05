@@ -5,9 +5,7 @@ UX • Product Strategy • AI Architecture • Agentic AI & Automation | Ex-Fou
  
 I design products, build them with AI, and share the skills I use along the way while learning every day myself.
 
-I take a strict strategy-first approach to complex problems. Backed by a diverse background in business, marketing, and strategy, I define what to build and architect how it runs. My work blends UX with AI product architecture, Agentic AI, and automation to rapidly prototype, test, and ship functional digital products.
-
-My route has taken me across industries, countries and roles. Not a straight line, and rarely by accident. Each move added a perspective I use in product work today.
+I take a strict strategy-first approach to complex problems. Backed by a diverse background in business, marketing, and strategy, I define what to build and how it runs. 
 
 I completed the Product Design (UX/UI) Certificate at Digitale Leute School: 848 units, hands-on projects and insights from leading practitioners at Airbnb, Miro and Zalando. Currently adding Vibe Coding / AI Design Engineering there to go deeper into prompt engineering, agentic AI, workflow automation and AI product architecture.
   
