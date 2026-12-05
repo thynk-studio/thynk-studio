@@ -23,8 +23,10 @@ Along the way, I'm sharing the skills I use in my own work: an open library for 
  
 * 👾 Portable Skills for Claude Code & Codex for all things product
 * ⛓️ AI Agent & Agentic Workflows from Research to Code
+* 🔍 Product strategy and UX research
+* 📝 Case study and CV support
 * 💻 Practical  Resources
-* 🪄...more to come 
+* 🪄 more to come... 
 
 **Currently working on:**
  
