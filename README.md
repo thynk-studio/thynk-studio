@@ -22,7 +22,7 @@ Along the way, I'm sharing the skills I use in my own work: an open library for 
 [Product Design Skills Library](https://github.com/thynk-studio/product-design-skills)
  
 * 👾 Portable Skills for Claude Code & Codex for all things product
-* ⛓️ AI Agent & Agentic Workflows from Research to Code
+* ⛓️ AI Agents & Agentic Workflows from Research to Code
 * 🔍 Product strategy and UX research
 * 📝 Case study and CV support
 * 💻 Practical  Resources
