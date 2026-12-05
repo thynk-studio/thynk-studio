@@ -13,7 +13,7 @@ I completed the Product Design (UX/UI) Certificate at Digitale Leute School: 848
   
 ## 🚀 What I'm building
  
-thynk studio is my experimental home (for now) where my own digital products get designed, built and shipped end to end.
+thynk studio is my experimental home where my own digital products get designed, built and shipped end to end.
 
 Along the way, I'm sharing the skills I use in my own work: an open library for product designers who design and build with AI. Take them, adapt them and make them yours.
 
